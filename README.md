@@ -21,12 +21,13 @@ bool mentcare::isValidPatientEmail(const std::string& email);
 | 2 | GREEN – simplest code that makes every test pass | 13 passed |
 | 3 | REFACTOR – manual parsing replaced by one std::regex + named length constant; tests unchanged | 13 passed |
 
-## Structure
+## Files
 ```
-src/PatientEmail.h / .cpp        production code
-test/PatientEmailTest.cpp            unit tests (Setup -> Call -> Assert)
-test/mini_test.h               small JUnit-style test harness (SetUp = @Before, TearDown = @After)
-run_tests.bat / run_tests.sh   compile and run
+PatientEmail.h          interface
+PatientEmail.cpp        production code (final version after refactoring)
+PatientEmailTest.cpp    unit tests (Setup -> Call -> Assert)
+mini_test.h             small JUnit-style test harness (SetUp = @Before, TearDown = @After)
+run_tests.bat / .sh     compile and run
 ```
 
 ## Run

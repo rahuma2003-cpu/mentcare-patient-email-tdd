@@ -3,7 +3,7 @@
 // Each test: Setup (prepare data) -> Call (run the function) -> Assert (check result).
 #include <string>
 
-#include "../src/PatientEmail.h"
+#include "PatientEmail.h"
 #include "mini_test.h"
 
 using mentcare::isValidPatientEmail;
